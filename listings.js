@@ -10,7 +10,8 @@ window.SASK_LISTINGS = [
     trade: "or the other half, if you found it",
     seller: "trailmix_terry",
     blurb: "Runs on hope and a prayer. Missing: one ski, most of the seat, and any paperwork. Comes with a handwritten note that says 'she was a good girl.' Track still has last winter's ice in it. Pickup only, and you'll need a trailer, a cousin, and a block heater for the cousin.",
-    emoji: "🛷"
+    emoji: "🛷",
+    photo: "img/half-sled.jpg"
   },
   {
     id: "haunted-freeze",
@@ -22,7 +23,8 @@ window.SASK_LISTINGS = [
     trade: "or 2 flats of perogies, no questions",
     seller: "basement_bev",
     blurb: "Keeps meat frozen and also keeps whispering the score of a 1989 brier. Lid sticks unless you knock twice. Previous owner swears the cabbage rolls rearranged themselves. We do not recommend storing wedding leftovers in it. Delivery not available; the freeze refuses to leave the basement.",
-    emoji: "🧊"
+    emoji: "🧊",
+    photo: "img/haunted-freeze.jpg"
   },
   {
     id: "skidoo-track",
@@ -34,7 +36,8 @@ window.SASK_LISTINGS = [
     trade: "will trade for a 2-4 and a ride to Saskatoon",
     seller: "ditch_dave",
     blurb: "Lugs are honest. One clip is a zip tie with ambition. Smells like two-stroke and a Tim's double-double that froze to the seat. Fits most sleds if you believe hard enough. Buyer hauls. Seller will wave from the shop while holding a coffee.",
-    emoji: "❄️"
+    emoji: "❄️",
+    photo: "img/skidoo-track.jpg"
   },
   {
     id: "tupperware-lids",
@@ -46,7 +49,8 @@ window.SASK_LISTINGS = [
     trade: "or one matching lid, if such a thing exists",
     seller: "cupboard_chaos",
     blurb: "Forty-three lids. Zero containers. Includes three that only fit a bowl your aunt took back in 2006. One lid is labeled 'NOT GRAVY' in marker. Perfect for people who enjoy a scavenger hunt every time they open the fridge. Cash only. No lid left behind.",
-    emoji: "🥡"
+    emoji: "🥡",
+    photo: "img/tupperware-lids.jpg"
   },
   {
     id: "riders-flag",
@@ -58,7 +62,8 @@ window.SASK_LISTINGS = [
     trade: "or a clean one, if the Riders win the next one",
     seller: "green_until_i_die",
     blurb: "Flown proudly through three Grey Cup droughts and one unfortunate barbecue incident. Singe is on the corner, not the logo. Still snaps in a prairie wind. Comes with a clothespin and a story about a neighbour who cheers for the other team. We do not speak to that neighbour.",
-    emoji: "🏈"
+    emoji: "🏈",
+    photo: "img/riders-flag.jpg"
   },
   {
     id: "grain-bin-home",
@@ -70,7 +75,8 @@ window.SASK_LISTINGS = [
     trade: "or a decent truck and a generator",
     seller: "bin_there",
     blurb: "Former wheat storage, current conversation piece. Roof mostly on. Door mostly a door. Insulation is 'wear a bunnyhug.' No plumbing, but the view of the grid road is unbeatable at sunrise. HOA does not exist. Mice have opinions. Bring your own ladder and your own optimism.",
-    emoji: "🌾"
+    emoji: "🌾",
+    photo: "img/grain-bin-home.jpg"
   },
   {
     id: "farm-dog",
@@ -82,7 +88,8 @@ window.SASK_LISTINGS = [
     trade: "free to a good yard with a loose fence philosophy",
     seller: "porchlight_pat",
     blurb: "Answers to Duke, Buddy, Hey You, and the dinner whistle. Disappears for 20 minutes to three days. Returns with burrs, a satisfied look, and occasionally a neighbour's garden gnome. Good with kids, suspicious of vacuum cleaners, loyal to whoever has the cheese. Shots up to date. Manners: prairie.",
-    emoji: "🐕"
+    emoji: "🐕",
+    photo: "img/farm-dog.jpg"
   },
   {
     id: "block-heater",
@@ -94,7 +101,8 @@ window.SASK_LISTINGS = [
     trade: "or a working extension cord, mine froze",
     seller: "minus40_mike",
     blurb: "Rated for Saskatchewan winters in theory. In practice it warms the block on Tuesdays. Cord is electrical-taped in two places and prayer in a third. If your truck starts, the heater takes credit. If it doesn't, the heater was 'thinking about it.' Sold as-is, as-cold, as-Saskatchewan.",
-    emoji: "🔌"
+    emoji: "🔌",
+    photo: "img/block-heater.jpg"
   },
   {
     id: "bunnyhugs",
@@ -106,7 +114,8 @@ window.SASK_LISTINGS = [
     trade: "or a clean bunnyhug and no follow-up questions",
     seller: "hoodie_hoarder",
     blurb: "Saskatchewan formalwear, bulk lot. Sizes run from 'kid' to 'uncle at the rink.' Colours: green, faded green, and a red one we don't talk about. One still has a curling-club pin and a raffle ticket from 2014. Washed once, in theory. Pickup from a garage that is 60% bunnyhugs by volume.",
-    emoji: "🧥"
+    emoji: "🧥",
+    photo: "img/bunnyhugs.jpg"
   },
   {
     id: "mosquito-net",
@@ -118,7 +127,8 @@ window.SASK_LISTINGS = [
     trade: "or a can of bug spray that actually works",
     seller: "swat_team_sue",
     blurb: "Kept the bugs out of a cabin for two summers, then the bugs unionized. Holes are small, mosquitoes are motivated. Still useful as a pasta strainer if you don't look too close. Comes with a fly swatter that has seen things. North Saskatchewan not included, but it will find you anyway.",
-    emoji: "🦟"
+    emoji: "🦟",
+    photo: "img/mosquito-net.jpg"
   },
   {
     id: "perogy-maker",
@@ -130,7 +140,8 @@ window.SASK_LISTINGS = [
     trade: "or a dozen homemade, extra onion",
     seller: "baba_approved",
     blurb: "Presses a respectable perogy if you flour everything including yourself. Occasionally produces one extra perogy nobody remembers filling. We think Baba is checking your pinch. Includes recipe card in handwriting that just says 'you know.' Do not rush the dough. Baba will know.",
-    emoji: "🥟"
+    emoji: "🥟",
+    photo: "img/perogy-maker.jpg"
   },
   {
     id: "gopher-traps",
@@ -154,7 +165,8 @@ window.SASK_LISTINGS = [
     trade: "or a tin that still smells like coffee",
     seller: "junkdrawer_jim",
     blurb: "Every farm needs one. Contents: 200 screws, 14 washers, a key to nothing, a fuse, and a Lego that is not a screw. Lid is dented from being used as a hammer. No inventory list. Finding the right screw is a spiritual practice. Tin included. Coffee not included. Never was.",
-    emoji: "☕"
+    emoji: "☕",
+    photo: "img/tims-screws.jpg"
   },
   {
     id: "windshield",
@@ -166,7 +178,8 @@ window.SASK_LISTINGS = [
     trade: "or a ride down a paved road, just once",
     seller: "chip_happens",
     blurb: "Star crack, two chips, and a memory of a deer that thought about it. Wipers optional; the cracks provide a folk-art rainbow at sunset. Fits a half-ton if the half-ton is feeling generous. Not DOT approved. Very prairie approved. Bring gloves. Bring a friend. Bring another windshield, honestly.",
-    emoji: "🪟"
+    emoji: "🪟",
+    photo: "img/windshield.jpg"
   },
   {
     id: "jumper-cables",
@@ -178,7 +191,8 @@ window.SASK_LISTINGS = [
     trade: "or a boost, if you can find the clamps",
     seller: "boost_me_bro",
     blurb: "Heavy-gauge, colour-coded, presently one solid U of ice. Thaw indoors overnight, not on the stove, we learned that. Once thawed, they jump most things except a tractor that has given up on life. Clamps bite. Owner's fingers still remember last January.",
-    emoji: "🔋"
+    emoji: "🔋",
+    photo: "img/jumper-cables.jpg"
   },
   {
     id: "wheat-ornament",
@@ -190,7 +204,8 @@ window.SASK_LISTINGS = [
     trade: "or two shortbread cookies",
     seller: "tree_lot_tina",
     blurb: "Handmade at a church bazaar by someone named Doreen. Glitter has migrated into every other ornament you own. Hook is a paperclip with history. Smells faintly of attic and cinnamon. Perfect for a tree that already has too many ornaments and not enough wheat.",
-    emoji: "🎄"
+    emoji: "🎄",
+    photo: "img/wheat-ornament.jpg"
   },
   {
     id: "curling-broom",
@@ -202,7 +217,8 @@ window.SASK_LISTINGS = [
     trade: "or a spare rock, long story",
     seller: "hurry_hard_hank",
     blurb: "Head is worn honest. Handle has tape from three different bonspiels. Still yells 'HARD' if you swing it near ice. Not for kitchen floors; it will judge your crumbs. Comes with a button that says I ❤️ the hack. Partner not included. Skip not included. Drama included.",
-    emoji: "🥌"
+    emoji: "🥌",
+    photo: "img/curling-broom.jpg"
   },
   {
     id: "combine-tire-pool",
@@ -214,7 +230,8 @@ window.SASK_LISTINGS = [
     trade: "or a real pool, if the kids unionize",
     seller: "yard_yoda",
     blurb: "Holds water, kids, a dog, and one very committed goose last July. Drain hole means you refill it, which builds character. Black rubber gets hot enough to cook a wiener, which the kids consider a bonus. Not a flotation device. Very much a farm flotation device.",
-    emoji: "🛟"
+    emoji: "🛟",
+    photo: "img/combine-tire-pool.jpg"
   },
   {
     id: "free-kittens",
@@ -226,7 +243,8 @@ window.SASK_LISTINGS = [
     trade: "free, but Mayor interviews you",
     seller: "porch_postings",
     blurb: "Ad said kittens. Mayor showed up instead. Mayor is 14, runs the step, and accepts rent in tuna. Not a kitten. Will not become a kitten. Excellent mouser if the mouse is already tired. Comes with a cushion, a glare, and a town council of one.",
-    emoji: "🐈"
+    emoji: "🐈",
+    photo: "img/free-kittens.jpg"
   },
   {
     id: "satellite-dish",
@@ -238,7 +256,8 @@ window.SASK_LISTINGS = [
     trade: "or rabbit ears and a tall cousin",
     seller: "static_stan",
     blurb: "Mounted, unmounted, remounted, now leaning on the shed. Picks up a looping forecast for a Tuesday that already happened. Snow on the dish is traditional. Birds like it. You might like it as modern art. Remote not included. The weather is included, whether you want it or not.",
-    emoji: "📡"
+    emoji: "📡",
+    photo: "img/satellite-dish.jpg"
   },
   {
     id: "hockey-net",
@@ -250,7 +269,8 @@ window.SASK_LISTINGS = [
     trade: "or a roll of tape and a dream",
     seller: "rink_rat_rita",
     blurb: "Backyard rink survivor. Mesh is honest. One post left for a better life, or possibly a bonfire. Pucks still go in if you aim at the remaining post and apologize. Great for kids, dogs, and anyone practicing disappointment. Ice not included. Winter is included.",
-    emoji: "🏒"
+    emoji: "🏒",
+    photo: "img/hockey-net.jpg"
   },
   {
     id: "wedding-tent",
@@ -262,7 +282,8 @@ window.SASK_LISTINGS = [
     trade: "or help putting it up, which is the real price",
     seller: "tent_auntie",
     blurb: "Seats 80 if nobody brought a second cousin. Poles: 11 of 12. The missing pole is a broom. Canvas has a punch stain shaped like Saskatchewan. Setup requires four adults, two grudges, and a calm wind, so maybe wait until July 2099. Smells like cake, rain, and speeches.",
-    emoji: "⛺"
+    emoji: "⛺",
+    photo: "img/wedding-tent.jpg"
   },
   {
     id: "vcr",
@@ -274,7 +295,8 @@ window.SASK_LISTINGS = [
     trade: "or a tape it hasn't eaten yet",
     seller: "rewind_ron",
     blurb: "Plays most things if you slap the top twice and say please. Clock still blinks 12:00, as is tradition. Ate a copy of a recital in 2003 and has not apologized. Remote works from the kitchen if you stand in the doorway. Cables are a nest. Manual is a rumour.",
-    emoji: "📼"
+    emoji: "📼",
+    photo: "img/vcr.jpg"
   },
   {
     id: "left-boots",
@@ -286,7 +308,8 @@ window.SASK_LISTINGS = [
     trade: "or two right boots, size whatever",
     seller: "mudroom_mary",
     blurb: "Both left. Both size 10. Both have seen a dugout. Excellent if you have two left feet, which after a barn dance you might. Right boots sold separately in a different decade. Waterproof until the water is taller than the boot, which is how gumbo works.",
-    emoji: "🥾"
+    emoji: "🥾",
+    photo: "img/left-boots.jpg"
   },
   {
     id: "fence-posts",
@@ -298,7 +321,8 @@ window.SASK_LISTINGS = [
     trade: "each, or a dozen for a handshake",
     seller: "post_hole_paul",
     blurb: "Lot of 30. Some are posts. Some are 'posts adjacent.' Treated, weathered, and slightly opinionated. A string line will help. A level will laugh. Buyer loads. Bring gloves; one post has a nail that has been waiting since the nineties.",
-    emoji: "🪵"
+    emoji: "🪵",
+    photo: "img/fence-posts.jpg"
   },
   {
     id: "snowblower",
@@ -310,7 +334,8 @@ window.SASK_LISTINGS = [
     trade: "or a shovel and lower expectations",
     seller: "drift_buster",
     blurb: "Starts on the fourth pull if the moon is right. Throws snow approximately toward the ditch. Shear pins sold separately, constantly. Auger has a personality. Best used after the neighbour with the newer blower has already done the lane, so you can look busy. Includes prayer card.",
-    emoji: "🌨️"
+    emoji: "🌨️",
+    photo: "img/snowblower.jpg"
   },
   {
     id: "wagon-wheel",
@@ -322,7 +347,8 @@ window.SASK_LISTINGS = [
     trade: "or a mailbox that needs a personality",
     seller: "yard_art_yvonne",
     blurb: "Lean it on a fence and suddenly you have a ranch. Heavy. Honest. Splinters are complimentary. Not decorative in the store-bought sense; decorative in the 'we found this behind the quonset' sense. Makes a great photo. Makes a poor frisbee. We tried.",
-    emoji: "🛞"
+    emoji: "🛞",
+    photo: "img/wagon-wheel.jpg"
   },
   {
     id: "vhs-box",
@@ -334,7 +360,8 @@ window.SASK_LISTINGS = [
     trade: "or a working VCR, see Esterhazy",
     seller: "tape_trader",
     blurb: "Twelve tapes. Labels peeled. Could be Christmas 1996. Could be a curling final. Could be 11 hours of a fireplace. One tape rattles. We have not watched them because the VCR is in another town and also cursed. Sold as a time capsule with no map.",
-    emoji: "📦"
+    emoji: "📦",
+    photo: "img/vhs-box.jpg"
   },
   {
     id: "chicken-coop",
@@ -346,7 +373,8 @@ window.SASK_LISTINGS = [
     trade: "or eggs for a year, honour system",
     seller: "henhouse_helen",
     blurb: "Solid coop, slightly leaning, very loved. Hens included if you can catch them. Rooster not included because the rooster is a menace and also the landlord. Nest boxes work. Latch works if you lift AND swear. Fox not included but may apply.",
-    emoji: "🐔"
+    emoji: "🐔",
+    photo: "img/chicken-coop.jpg"
   },
   {
     id: "ice-shack",
@@ -358,7 +386,8 @@ window.SASK_LISTINGS = [
     trade: "or a dry shack and a better winter",
     seller: "auger_andy",
     blurb: "Was on the ice. Ice had other plans. Shack is now a lakeside conversation. Stove inside is fine, spiritually. Rod holders intact. Needs a tow, a winch, and a friend who owes you. Fish not included. Fish are laughing. Great deal if you own a barge, which you don't.",
-    emoji: "🎣"
+    emoji: "🎣",
+    photo: "img/ice-shack.jpg"
   },
   {
     id: "bingo-daubers",
@@ -382,7 +411,8 @@ window.SASK_LISTINGS = [
     trade: "or a pair of boots that aren't lefts only",
     seller: "gumbo_gary",
     blurb: "Beautiful in August if you don't walk on it. In April it is a lake with ambitions. Survey stakes last seen heading south. No buildings, no well, several gopher condos. Title is real enough for a joke website, which this is. Do not actually buy land from a parody. Please.",
-    emoji: "🌧️"
+    emoji: "🌧️",
+    photo: "img/gumbo-acre.jpg"
   },
   {
     id: "jackalope",
@@ -394,7 +424,8 @@ window.SASK_LISTINGS = [
     trade: "or a better jackalope, if the woods provide",
     seller: "antler_al",
     blurb: "Mounted on a plaque that says 'BELIEVE.' Antlers are twigs, wired with love and fishing line. One eye is a button. The other eye is also a button, but fancier. Perfect above a cabin door to confuse guests from away. Not haunted. Probably. The rabbit looks like it knows.",
-    emoji: "🐇"
+    emoji: "🐇",
+    photo: "img/jackalope.jpg"
   },
   {
     id: "furnace-filter",
@@ -406,7 +437,8 @@ window.SASK_LISTINGS = [
     trade: "or a filter that has met this decade",
     seller: "basement_bin",
     blurb: "Still in the plastic, which is doing a lot of work. Size is 'whatever was on sale.' Dust not included yet, but it is eager. Found behind a curling trophy and a bag of twist ties. If your furnace is from 2011, this is a reunion. If not, it's a conversation.",
-    emoji: "🌬️"
+    emoji: "🌬️",
+    photo: "img/furnace-filter.jpg"
   },
   {
     id: "circle-mower",
@@ -418,7 +450,8 @@ window.SASK_LISTINGS = [
     trade: "or a mower that understands straight lines",
     seller: "lawn_legend",
     blurb: "Steering has a favourite direction: left, forever. Deck cuts if you accept crop circles as a landscaping style. Seat is duct-taped in the Gord-approved way. Starts with a jump, a tap, and a compliment. Yard will look like a crop circle. Neighbours will ask questions. You will not have answers.",
-    emoji: "🚜"
+    emoji: "🚜",
+    photo: "img/circle-mower.jpg"
   },
   {
     id: "valentines",
@@ -430,7 +463,8 @@ window.SASK_LISTINGS = [
     trade: "or a stamp and some courage",
     seller: "unsigned_sam",
     blurb: "From Love, SK, which is a real town and a lot of pressure. Cards are sincere, slightly glittered, and addressed to 'you know who.' You do not know who. Perfect for recycling into a scrapbook or finally mailing one to a cousin as a joke. Postage not included. Feelings extra.",
-    emoji: "💌"
+    emoji: "💌",
+    photo: "img/valentines.jpg"
   },
   {
     id: "weather-vane",
@@ -442,7 +476,8 @@ window.SASK_LISTINGS = [
     trade: "or a forecast that isn't just 'wind'",
     seller: "vane_vic",
     blurb: "Rooster style. Spins freely except when it matters. Survived hail, a teenager with a BB gun, and one wedding dance in the yard. Mounting bracket included. Roof not included. If it points north, enjoy the rare event. If it points at the Co-op, that's just hunger.",
-    emoji: "🐓"
+    emoji: "🐓",
+    photo: "img/weather-vane.jpg"
   },
   {
     id: "reading-glasses",
@@ -454,7 +489,8 @@ window.SASK_LISTINGS = [
     trade: "or the other lens, last seen in a hymn book",
     seller: "squint_squad",
     blurb: "Found in Eyebrow, which feels thematically correct. One lens, one temple, infinite squinting. Good for reading menus if you close one eye anyway. Case is a mint tin. Not a medical device. Very much a junk-drawer device. Comes with a receipt from a bake sale.",
-    emoji: "👓"
+    emoji: "👓",
+    photo: "img/reading-glasses.jpg"
   },
   {
     id: "cabbage-rolls",
@@ -466,7 +502,8 @@ window.SASK_LISTINGS = [
     trade: "or a clean loaf pan, this one is staying",
     seller: "fellowship_freezer",
     blurb: "Made by a committee. Sauce is a family secret and also ketchup-adjacent. Frozen solid enough to use as a doorstop until Thursday. Reheat until bubbling and the church basement smell returns. Not haunted, unlike the Moose Jaw freeze. Pan has a dent from a hymn book.",
-    emoji: "🥬"
+    emoji: "🥬",
+    photo: "img/cabbage-rolls.jpg"
   },
   {
     id: "extension-cords",
@@ -478,7 +515,8 @@ window.SASK_LISTINGS = [
     trade: "or one 100-foot cord, the prairie unicorn",
     seller: "cord_knot_carl",
     blurb: "Seven cords, fused by winter into one organism. Shortest is 3 feet. Longest is 25 feet and lives at the bottom. Outdoor-rated until the tape fails, which is a lifestyle. Includes a three-way splitter that has seen a block heater, a kettle, and a poor decision.",
-    emoji: "🪢"
+    emoji: "🪢",
+    photo: "img/extension-cords.jpg"
   },
   {
     id: "grain-shovel",
@@ -490,7 +528,8 @@ window.SASK_LISTINGS = [
     trade: "or a new shovel and a younger back",
     seller: "bin_crew",
     blurb: "Scooped enough wheat to fill a small elevator and a large complaint. Blade is thin, handle is taped, memories are thick. Still works for snow if the snow is polite. Hang it in the shop as a relic. Or keep scooping. The shovel does not care. The shovel has seen harvest.",
-    emoji: "🛠️"
+    emoji: "🛠️",
+    photo: "img/grain-shovel.jpg"
   },
   {
     id: "mosquito-zapper",
@@ -502,7 +541,189 @@ window.SASK_LISTINGS = [
     trade: "or citronella and a screened porch",
     seller: "zapper_zed",
     blurb: "Works great, in that it gathers the entire mosquito population for a meeting on your deck. Zaps occasionally. Hums constantly. Light is visible from the next yard, which is how they find you. Hang it at the neighbour's if you want peace. They will notice. Eventually.",
-    emoji: "⚡"
+    emoji: "⚡",
+    photo: "img/mosquito-zapper.jpg"
+  },
+  {
+    id: "tailgate-hwy11",
+    title: "One (1) tailgate, came off on Hwy 11, no questions",
+    town: "Davidson",
+    region: "Central",
+    category: "Truck Parts",
+    price: 85,
+    trade: "or a ride back to where it bounced",
+    seller: "hwy11_hopper",
+    blurb: "Departed the truck somewhere between the elevators and the next coffee. Paint is 'prairie camouflage.' Latch works if you lift, swear, and believe. Comes with a story and zero paperwork. No questions means no questions. Buyer hauls. Bring a ratchet strap and a cousin.",
+    emoji: "🛻",
+    photo: "img/tailgate-hwy11.jpg"
+  },
+  {
+    id: "lift-kit",
+    title: "Lift kit, lifted nothing but my spirits",
+    town: "Swift Current",
+    region: "West",
+    category: "Truck Parts",
+    price: 120,
+    trade: "or a stock truck and lower expectations",
+    seller: "hopeful_hank",
+    blurb: "Box says lift kit. Truck says otherwise. Springs have opinions. Instructions are a rumour. Great for people who want to look taller in the Co-op parking lot without actually leaving the parking lot. Alignment not included. Confidence included.",
+    emoji: "📐",
+    photo: "img/lift-kit.jpg"
+  },
+  {
+    id: "dually-fender",
+    title: "Dually fender, single",
+    town: "Estevan",
+    region: "South",
+    category: "Truck Parts",
+    price: 45,
+    trade: "or the other fender, if it ever turns up",
+    seller: "one_of_two",
+    blurb: "Fits a dually, in theory. Sold as a single, in practice. Rust is decorative. Bolt holes are 'suggestions.' Perfect if your other fender is also missing and you enjoy symmetry as a concept. Pickup only. Bring gloves and a sense of humour.",
+    emoji: "🛡️",
+    photo: "img/dually-fender.jpg"
+  },
+  {
+    id: "bench-seat",
+    title: "Bench seat with 40 years of Tim's lids underneath",
+    town: "Regina",
+    region: "South",
+    category: "Truck Parts",
+    price: 60,
+    trade: "or a shop vac and no follow-up questions",
+    seller: "seat_spring_sue",
+    blurb: "Springs still spring. Foam is a memory. Lift the cushion and you will find lids, receipts, a hockey card, and a mystery bolt. Do not lift the cushion if you are eating. Fits most half-tons if the half-ton is feeling generous. Smell is 'road trip, 1998.'",
+    emoji: "🪑",
+    photo: "img/bench-seat.jpg"
+  },
+  {
+    id: "rusty-chev-box",
+    title: "Rusty Chev box, structural integrity: emotional",
+    town: "Yorkton",
+    region: "East",
+    category: "Truck Parts",
+    price: 200,
+    trade: "or a box that still believes in itself",
+    seller: "box_of_feelings",
+    blurb: "Holds gravel, regrets, and one spare tire that is more rust than rubber. Tailgate not included; see Davidson. Floor has ventilation you did not ask for. Great as a garden bed, a conversation piece, or a reminder that paint is optional. Buyer needs a trailer and a priest.",
+    emoji: "📦",
+    photo: "img/rusty-chev-box.jpg"
+  },
+  {
+    id: "block-heater-cord",
+    title: "Block heater cord, only plugged in with truck running away once",
+    town: "Prince Albert",
+    region: "North",
+    category: "Truck Parts",
+    price: 15,
+    trade: "or a cord that has never seen a bumper",
+    seller: "cord_confessor",
+    blurb: "Outdoor-rated until the tape fails. One end is a plug. The other end is also a plug, which is the whole point. Slightly stretched from the time someone forgot to unplug. Works on cold mornings if the outlet is closer than the extension-cord nest. Sold as-is, as-cold.",
+    emoji: "🔌",
+    photo: "img/block-heater-cord.jpg"
+  },
+  {
+    id: "tow-strap",
+    title: "Tow strap, tested on 3 in-laws",
+    town: "Moose Jaw",
+    region: "South",
+    category: "Truck Parts",
+    price: 28,
+    trade: "or a winch and a calmer family",
+    seller: "ditch_diplomat",
+    blurb: "Yellow, honest, and slightly muddy. Recovered three vehicles and at least one awkward Thanksgiving. Hooks included if you can find them in the truck box. Not a toy. Very much a prairie necessity. Comes with advice: hook the frame, not the bumper, and do not stand in the middle.",
+    emoji: "🎗️",
+    photo: "img/tow-strap.jpg"
+  },
+  {
+    id: "one-hubcap",
+    title: "One (1) hubcap, the other three joined a commune",
+    town: "Weyburn",
+    region: "South",
+    category: "Truck Parts",
+    price: 8,
+    trade: "or any hubcap that still believes in matching",
+    seller: "hubcap_hermit",
+    blurb: "Chrome-adjacent. Dented in a way that tells a story about a grid road and a gopher hole. Fits a wheel if the wheel is lonely. Excellent frisbee in a pinch. Not a full set. Will never be a full set. The commune is not taking visitors.",
+    emoji: "⚪",
+    photo: "img/one-hubcap.jpg"
+  },
+  {
+    id: "side-mirror",
+    title: "Cracked side mirror, still shows the ditch you just found",
+    town: "Kindersley",
+    region: "Central",
+    category: "Truck Parts",
+    price: 18,
+    trade: "or a mirror with fewer life lessons",
+    seller: "ditch_looker",
+    blurb: "Passenger side, mostly. Crack is a prairie star. Housing is zip-tied in the Gord-approved way. Still useful for seeing how close you are to the mailbox. Not DOT approved. Very farm-approved. Bring a screwdriver and patience.",
+    emoji: "🪞",
+    photo: "img/side-mirror.jpg"
+  },
+  {
+    id: "mud-flaps",
+    title: "Mud flaps, one pair, one of them is mostly a memory",
+    town: "North Battleford",
+    region: "West",
+    category: "Truck Parts",
+    price: 22,
+    trade: "or flaps that have not met gumbo",
+    seller: "splash_guard",
+    blurb: "Left flap: present. Right flap: conceptual. Both have seen a spring road and a wedding convoy. Hardware is a coffee tin of bolts. Keeps mud off the truck behind you, sometimes. Pickup from a yard that is 40% mud by volume.",
+    emoji: "💦",
+    photo: "img/mud-flaps.jpg"
+  },
+  {
+    id: "headache-rack",
+    title: "Headache rack, currently giving the headache",
+    town: "Meadow Lake",
+    region: "North",
+    category: "Truck Parts",
+    price: 95,
+    trade: "or a rack that still has all its bolts",
+    seller: "rack_attack",
+    blurb: "Steel, heavy, and slightly bent from a load of firewood and optimism. Mounting holes exist. Some of them even line up. Great for hauling lumber, hockey bags, and family drama. Buyer needs two people and a truck that still has a box. See Yorkton if it doesn't.",
+    emoji: "🧱"
+  },
+  {
+    id: "bald-spare",
+    title: "Spare tire, bald enough to need a toque",
+    town: "Lloydminster",
+    region: "West",
+    category: "Truck Parts",
+    price: 25,
+    trade: "or a tire with actual tread",
+    seller: "spare_and_square",
+    blurb: "Holds air if you ask nicely and check it every Sunday. Tread is a rumour. Rim is honest. Good as a temporary spare, a flower planter, or a reminder to buy a real tire. Valve stem included. Confidence not included. Do not take this to Regina on a Friday.",
+    emoji: "🛞",
+    photo: "img/bald-spare.jpg"
+  },
+  {
+    id: "truck-topper",
+    title: "Truck topper / cap, window cracked, dreams intact",
+    town: "Humboldt",
+    region: "Central",
+    category: "Truck Parts",
+    price: 150,
+    trade: "or a canopy that keeps the rain outside",
+    seller: "cap_collector",
+    blurb: "Fits a short box if the short box is feeling cooperative. Rear window has a crack shaped like Saskatchewan. Seals are 'mostly.' Great for hauling a dog, a freezer, or a cousin who lost a bet. Needs four people to lift and one person to apologize to the neighbours.",
+    emoji: "🏠",
+    photo: "img/truck-topper.jpg"
+  },
+  {
+    id: "running-board",
+    title: "Running board, missing, last seen helping someone into a half-ton",
+    town: "Melfort",
+    region: "North",
+    category: "Truck Parts",
+    price: 35,
+    trade: "or a step that is still attached",
+    seller: "step_aside",
+    blurb: "One side only. The other side left for a better truck. Chrome is 'vintage.' Brackets included, bolts optional. Useful if you are short, tired, or carrying a turkey. Not useful as a bumper, though someone tried. Pickup only.",
+    emoji: "🪜",
+    photo: "img/running-board.jpg"
   }
 ];
 
@@ -510,6 +731,7 @@ window.SASK_CATEGORIES = [
   "All",
   "Farm & Field",
   "Vehicles & Parts",
+  "Truck Parts",
   "Household",
   "Animals",
   "Clothing",

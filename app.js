@@ -107,10 +107,26 @@
         } else {
           priceHtml = "<span class=\"price\">" + money(item.price) + "</span>";
         }
+        var photoHtml;
+        if (item.photo) {
+          photoHtml =
+            "<img class=\"card-photo\" src=\"" +
+            item.photo +
+            "\" alt=\"" +
+            item.title.replace(/\"/g, "&quot;") +
+            "\" loading=\"lazy\" width=\"800\" height=\"600\">";
+        } else {
+          photoHtml =
+            "<div class=\"photo-soon\" role=\"img\" aria-label=\"Photo coming soon\">" +
+            "<span>Photo coming soon</span>" +
+            "<small>My cousin has the camera.</small>" +
+            "</div>";
+        }
         return (
           "<article class=\"card\" id=\"" +
           item.id +
           "\">" +
+          photoHtml +
           "<div class=\"card-top\">" +
           "<div class=\"emoji\" aria-hidden=\"true\">" +
           item.emoji +

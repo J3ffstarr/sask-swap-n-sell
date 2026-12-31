@@ -9,8 +9,9 @@ Founded: 1987, in a Quonset outside Eyebrow.
 
 ## What's on the site
 
-- Classifieds-style homepage with 40+ joke listings from towns all over Saskatchewan
+- Classifieds-style homepage with 50+ joke listings from towns all over Saskatchewan, including a Truck Parts category
 - Filter by category and region (North / Central / South / East / West), plus search
+- Real freely licensed photographs on the ads, stored in `img/`, with credits on `credits.html`
 - Fake **Message seller** buttons that pop a joke reply
 - Over-the-top sponsored boxes (Darlene's Bait, Tan & Tax; Gord's Discount Duct Tape Emporium; and friends)
 - **Are You Two Related?** checker with a dramatic fake scan. Same inputs give the same result. Nothing is saved or sent.
@@ -40,9 +41,11 @@ This repo is meant to be served from the **main** branch, **root** folder (`inde
 | File | Purpose |
 | --- | --- |
 | `index.html` | Homepage |
+| `credits.html` | Photo credits, sources, and licenses |
 | `styles.css` | Retro classified-site look, mobile friendly |
 | `listings.js` | Fake ads and seller replies |
 | `app.js` | Filters, modals, related checker, cousin discount |
+| `img/` | Compressed listing photographs and `credits.json` |
 | `og-preview.jpg` | Share preview image |
 | `favicon.svg` | Tab icon |
 | `404.html` | Lost-on-a-grid-road page |
