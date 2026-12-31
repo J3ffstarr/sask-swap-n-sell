@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#1f4d2a"/>
+  <rect x="5" y="5" width="54" height="54" rx="4" fill="#f3e6c4" stroke="#e8b923" stroke-width="3"/>
+  <text x="32" y="24" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-weight="700" fill="#1f4d2a">ODDS</text>
+  <text x="32" y="36" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#9b2c2c">&amp; ENDS</text>
+  <text x="32" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="8" fill="#1f4d2a">SASK</text>
+</svg>
