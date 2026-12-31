@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Odds and Ends Society of Sask | Sask Swap 'n' Sell</title>
+  <meta name="description" content="The Odds and Ends Society of Sask presents Sask Swap 'n' Sell: a fake, slightly unhinged Saskatchewan odds-and-ends marketplace. Parody only. Nothing is for sale.">
+  <meta name="theme-color" content="#1f4d2a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://j3ffstarr.github.io/sask-swap-n-sell/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Odds and Ends Society of Sask">
+  <meta property="og:title" content="The Odds and Ends Society of Sask | Sask Swap 'n' Sell">
+  <meta property="og:description" content="Odds and ends from towns all over Saskatchewan. Half a snowmobile, haunted deep freeze, mismatched Tupperware lids. Parody marketplace from the Society, est. 1987 in a Quonset outside Eyebrow.">
+  <meta property="og:image" content="https://j3ffstarr.github.io/sask-swap-n-sell/og-preview.jpg">
+  <meta property="og:image:alt" content="The Odds and Ends Society of Sask — Sask Swap 'n' Sell preview card">
+  <meta property="og:url" content="https://j3ffstarr.github.io/sask-swap-n-sell/">
+  <meta property="og:locale" content="en_CA">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Odds and Ends Society of Sask | Sask Swap 'n' Sell">
+  <meta name="twitter:description" content="A fake Saskatchewan odds-and-ends marketplace from The Odds and Ends Society of Sask. Motto: If it fits in the trunk, it's inventory.">
+  <meta name="twitter:image" content="https://j3ffstarr.github.io/sask-swap-n-sell/og-preview.jpg">
+  <meta name="twitter:image:alt" content="The Odds and Ends Society of Sask preview card">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#listings-board">Skip to listings</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <p class="brand-kicker">Est. 1987 · Quonset outside Eyebrow, SK</p>
+      <p class="brand-society">The Odds and Ends Society of Sask</p>
+      <p class="brand-market">Sask Swap 'n' Sell — the Society's odds-and-ends marketplace</p>
+      <p class="brand-motto">Motto: If it fits in the trunk, it's inventory.</p>
+      <nav class="nav" aria-label="Society sections">
+        <a href="#listings-board">Listings</a>
+        <a href="#related">Are you two related?</a>
+        <button type="button" class="btn btn-barn" id="open-cousin">Cousin discount</button>
+        <a href="#about-society">About the Society</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <span>★ SOCIETY BULLETIN: haunted deep freeze still humming in Moose Jaw ★ half a snowmobile in La Ronge ★ Roughriders flag only slightly singed ★ cousin discounts at the Quonset window ★ Darlene's Bait, Tan &amp; Tax now open till the mosquitoes quit ★ ★ SOCIETY BULLETIN: haunted deep freeze still humming in Moose Jaw ★ half a snowmobile in La Ronge ★ Roughriders flag only slightly singed ★ cousin discounts at the Quonset window ★ Darlene's Bait, Tan &amp; Tax now open till the mosquitoes quit ★ </span>
+  </div>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-card">
+        <h1 id="hero-title">Odds and ends for sale. Allegedly.</h1>
+        <p>Welcome to <strong>Sask Swap 'n' Sell</strong>, the official fake marketplace of <strong>The Odds and Ends Society of Sask</strong>. Junk-drawer finds, farm leftovers, and one grain-bin starter home, posted from real towns all over Saskatchewan.</p>
+        <p class="founding">Founded 1987 in a Quonset outside Eyebrow after three members tried to trade a snowmobile track for a matching Tupperware lid and nobody would blink first. The Society has been sorting other people's leftovers ever since. Members meet when the gravel allows.</p>
+      </div>
+    </section>
+
+    <section class="wrap" id="listings-board" aria-labelledby="board-title">
+      <div class="toolbar">
+        <h2 id="board-title">Society classifieds board</h2>
+        <p class="help">Filter by category and region, or search for gophers, bunnyhugs, or a town. Every ad is made up. Every town is real.</p>
+        <div class="filters">
+          <label>Search
+            <input id="search" type="search" placeholder="Try freezer, Ski-Doo, Love, gumbo…" autocomplete="off">
+          </label>
+          <label>Category
+            <select id="category"></select>
+          </label>
+          <label>Region
+            <select id="region"></select>
+          </label>
+        </div>
+        <p class="result-count" id="result-count"></p>
+        <div class="cousin-banner" id="cousin-banner" role="status"></div>
+      </div>
+      <div class="listings" id="listings"></div>
+    </section>
+
+    <div class="wrap ads" aria-label="Sponsored nonsense">
+      <aside class="ad">
+        <strong>Darlene's Bait, Tan &amp; Tax</strong>
+        Nightcrawlers, spray tan, and a shoebox of receipts. Walk in pale, leave slightly orange and audited. Serving the RM of Almost Eyebrow.
+        <small>Sponsored. Fake. Do not bring real tax documents.</small>
+      </aside>
+      <aside class="ad">
+        <strong>Gord's Discount Duct Tape Emporium</strong>
+        If it moves and it shouldn't, Gord has a roll. If it doesn't move and it should, Gord has two rolls. Bulk pricing for cousins.
+        <small>Sponsored by a man who is mostly tape at this point.</small>
+      </aside>
+    </div>
+
+    <section class="members" aria-labelledby="members-title">
+      <div class="wrap">
+        <h2 id="members-title">Members in good standing (this week)</h2>
+        <ul class="member-list">
+          <li><strong>Auntie Lorna, Keeper of the Spare Lids</strong> — Regina chapter. Has never found the matching bottom. Still looking.</li>
+          <li><strong>Gord, Duct Tape Laureate</strong> — Biggar. Fixed a combine, a marriage toast, and a leaky Quonset with one roll.</li>
+          <li><strong>The Quonset Committee</strong> — Eyebrow. Three folding chairs, one space heater, zero minutes.</li>
+          <li><strong>Porchlight Pat</strong> — Shaunavon. Sponsors the farm dog that mostly comes back.</li>
+          <li><strong>Baba-in-Residence</strong> — Humboldt. Approves perogies. Disapproves of rushing the dough.</li>
+          <li><strong>Cousin Carl (honorary)</strong> — Used block heaters and unsolicited advice. Dues paid in Timbits.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="wrap ads" aria-label="More sponsored nonsense">
+      <aside class="ad">
+        <strong>Prairie Pal Gopher Relocation</strong>
+        We don't eliminate gophers. We introduce them to your neighbour's garden. Satisfaction guaranteed for one of you.
+        <small>Not a real wildlife service. Please leave actual gophers alone.</small>
+      </aside>
+      <aside class="ad">
+        <strong>Cousin Carl's Used Block Heaters</strong>
+        Warms most engines on most Tuesdays. Extension cords sold separately, tangled, and slightly frozen.
+        <small>Carl is not a real cousin. Probably.</small>
+      </aside>
+    </div>
+
+    <section class="panel wrap" id="related" aria-labelledby="related-title">
+      <h2 id="related-title">Are You Two Related?</h2>
+      <p class="help">A dramatic Society service. Enter two names and a couple of prairie details. We will pretend to scan family trees across 14 rural municipalities. Same inputs, same joke. Nothing is saved or sent anywhere. This is not genealogy.</p>
+      <form id="related-form">
+        <div class="form-grid two">
+          <label>First name
+            <input id="name-a" name="name-a" type="text" maxlength="60" required placeholder="e.g. Casey">
+          </label>
+          <label>Second name
+            <input id="name-b" name="name-b" type="text" maxlength="60" required placeholder="e.g. Riley">
+          </label>
+          <label>Hometown of the first
+            <input id="town-a" name="town-a" type="text" maxlength="60" placeholder="e.g. Elbow">
+          </label>
+          <label>Hometown of the second
+            <input id="town-b" name="town-b" type="text" maxlength="60" placeholder="e.g. Love">
+          </label>
+          <label>Grandma's maiden name (optional, dangerous)
+            <input id="grandma" name="grandma" type="text" maxlength="60" placeholder="If you both know it, uh oh">
+          </label>
+          <label>Which church supper you met at
+            <input id="supper" name="supper" type="text" maxlength="80" placeholder="e.g. perogy night, fall supper, bake sale">
+          </label>
+        </div>
+        <button type="submit" class="btn">Scan the family trees</button>
+      </form>
+      <div class="scan" id="scan" aria-live="polite">
+        <div id="scan-text">Warming up the Quonset computer…</div>
+        <div class="scan-bar" aria-hidden="true"><span id="scan-bar-fill"></span></div>
+      </div>
+      <div class="result-box" id="related-result" aria-live="polite"></div>
+    </section>
+
+    <section class="panel wrap" id="about-society" aria-labelledby="about-title">
+      <h2 id="about-title">About The Odds and Ends Society of Sask</h2>
+      <p>The Society keeps a board of leftovers so good junk does not die alone in a shed. We are not a store, a co-op, a government office, or a dating service, even though the related-checker lives here now.</p>
+      <p>Dues are one odd and one end per year, or a pie if the odd is too odd. The Quonset outside Eyebrow still leans the same direction it leaned in 1987. That is considered heritage.</p>
+      <p>Want a cousin discount? Hit the gold button. Prove you know which uncle everyone avoids at weddings. The Society will issue a silly code and stamp fake prices with a cousin-price tag.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2>The Odds and Ends Society of Sask</h2>
+      <p>Sask Swap 'n' Sell · est. 1987 in a Quonset outside Eyebrow · motto: If it fits in the trunk, it's inventory.</p>
+      <div class="disclaimer">
+        <strong>Parody disclaimer:</strong> This is a joke website. Nothing is for sale. All listings, prices, seller handles, members, sponsors, and businesses are made up. Town names are real Saskatchewan places; the ads are not. No real people's names and no real businesses. The related checker and cousin discount are gags. No data is saved or sent anywhere. Please do not mail cash to a Quonset.
+      </div>
+      <p>© The Odds and Ends Society of Sask. No trackers. No backend. Just static files and prairie nonsense.</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="msg-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="msg-title">
+      <h2 id="msg-title">Message seller</h2>
+      <p id="msg-body"></p>
+      <label>Your fake message
+        <textarea id="msg-text" rows="3" placeholder="Is this still available? Asking for a cousin."></textarea>
+      </label>
+      <div class="reply" id="msg-reply" hidden></div>
+      <div class="modal-actions">
+        <button type="button" class="btn" id="msg-send">Send (not really)</button>
+        <button type="button" class="btn btn-ghost" data-close="msg-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="cousin-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="cousin-title">
+      <h2 id="cousin-title">Cousin verification window</h2>
+      <p class="help">Prove you're a cousin. Name one uncle everyone avoids at weddings, plus two more Society questions. Tiers: first cousin, second cousin, we think, or kissin-couz-no.</p>
+      <form id="cousin-form">
+        <div class="form-grid">
+          <label>Name one uncle everyone avoids at weddings
+            <input id="uncle" type="text" maxlength="60" required placeholder="Uncle …">
+          </label>
+          <label>What did grandma put in the cabbage rolls that nobody talks about?
+            <input id="cabbage" type="text" maxlength="80" required placeholder="Keep it PG">
+          </label>
+          <label>How many times did you get lost at the Co-op?
+            <input id="coop" type="text" maxlength="40" required placeholder="e.g. twice, plus the lumber yard">
+          </label>
+        </div>
+        <div class="modal-actions">
+          <button type="submit" class="btn">Issue coupon</button>
+          <button type="button" class="btn btn-ghost" data-close="cousin-modal">Close</button>
+        </div>
+      </form>
+      <div class="result-box show" id="cousin-result" hidden></div>
+    </div>
+  </div>
+
+  <script src="listings.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
